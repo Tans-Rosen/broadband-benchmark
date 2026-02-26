@@ -1,0 +1,18 @@
+{
+  "platform": "netflix_fast",
+  "tool": "fast-cli",
+  "tool_version": "5.2.0",
+  "node_arch": "arm64",
+  "timestamp": "2026-02-26T23:07:00Z",
+  "download_mbps": 590,
+  "upload_mbps": 30,
+  "latency_ms": 13,
+  "buffer_bloat_ms": 56,
+  "server": {
+    "locations": [
+      "New York, US",
+      "Newark, US"
+    ]
+  },
+  "note": "Collected via arm64 Chrome (non-headless not required; Rosetta issue resolved)."
+}

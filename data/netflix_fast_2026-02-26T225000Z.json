@@ -1,0 +1,33 @@
+{
+  "platform": "netflix_fast",
+  "tool": "fast-cli",
+  "tool_version": "5.2.0",
+  "node_arch": "arm64",
+  "timestamp": "2026-02-26T22:50:00Z",
+  "download_mbps": 860,
+  "upload_mbps": 35,
+  "latency_ms": 13,
+  "buffer_bloat_ms": 45,
+  "server": {
+    "locations": [
+      "New York, US",
+      "Newark, US"
+    ]
+  },
+  "raw": {
+    "downloadSpeed": 860,
+    "uploadSpeed": 35,
+    "downloadUnit": "Mbps",
+    "uploadUnit": "Mbps",
+    "downloaded": 1090,
+    "uploaded": 30,
+    "latency": 13,
+    "bufferBloat": 45,
+    "userLocation": "New York City, US",
+    "serverLocations": [
+      "New York, US",
+      "Newark, US"
+    ],
+    "userIp": "2603:7000:9600:1a9d:a1d2:7efe:3553:43ed"
+  }
+}

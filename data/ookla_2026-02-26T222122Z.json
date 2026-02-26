@@ -1,0 +1,50 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest-cli",
+  "tool_version": "2.1.3",
+  "timestamp": "2026-02-26T22:21:22.339111Z",
+  "download_mbps": 445.76,
+  "upload_mbps": 34.5,
+  "latency_ms": 18.812,
+  "server": {
+    "name": "New York, NY",
+    "sponsor": "MIRHosting",
+    "host": "speedtest.us.mirhosting.net:8080",
+    "id": "15176"
+  },
+  "client_isp": "Spectrum",
+  "raw": {
+    "download": 445764317.6403519,
+    "upload": 34495543.917513184,
+    "ping": 18.812,
+    "server": {
+      "url": "http://speedtest.us.mirhosting.net:8080/speedtest/upload.php",
+      "lat": "40.7127",
+      "lon": "-74.0059",
+      "name": "New York, NY",
+      "country": "United States",
+      "cc": "US",
+      "sponsor": "MIRHosting",
+      "id": "15176",
+      "host": "speedtest.us.mirhosting.net:8080",
+      "d": 10.022374453608998,
+      "latency": 18.812
+    },
+    "timestamp": "2026-02-26T22:21:22.339111Z",
+    "bytes_sent": 43319296,
+    "bytes_received": 409373932,
+    "share": null,
+    "client": {
+      "ip": "67.243.145.186",
+      "lat": "40.8",
+      "lon": "-73.9763",
+      "isp": "Spectrum",
+      "isprating": "3.7",
+      "rating": "0",
+      "ispdlavg": "0",
+      "ispulavg": "0",
+      "loggedin": "0",
+      "country": "US"
+    }
+  }
+}

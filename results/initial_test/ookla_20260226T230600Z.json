@@ -1,0 +1,15 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest-cli",
+  "tool_version": "2.1.3",
+  "timestamp": "2026-02-26T23:06:00Z",
+  "download_mbps": 639.91,
+  "upload_mbps": 33.27,
+  "latency_ms": 20.836,
+  "server": {
+    "name": "New York, NY",
+    "sponsor": "Optimum Online",
+    "host": "speedgauge2.optonline.net:8080"
+  },
+  "client_isp": "Spectrum"
+}

@@ -1,0 +1,12 @@
+{
+  "platform": "mlab",
+  "tool": "ndt7-client",
+  "tool_version": "v0.10.1",
+  "timestamp": "2026-02-26T22:21:58Z",
+  "download_mbps": 509.84,
+  "upload_mbps": 35.06,
+  "latency_ms": 20.67,
+  "server": {
+    "name": "ndt-mlab1-lga04.mlab-oti.measurement-lab.org"
+  }
+}
