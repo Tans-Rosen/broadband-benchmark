@@ -1,0 +1,15 @@
+timestamp,date,location,platform,download_mbps,upload_mbps,latency_ms,buffer_bloat_ms,server_name,isp,tool,tool_version,run_success,error_msg
+2026-03-13T04:45:57.042731Z,2026-03-13,home,ookla,228.83,35.13,34.942,,"Miami, FL ServerPronto",Comcast Cable,speedtest-cli,2.1.3,true,
+2026-03-13T04:46:30Z,2026-03-13,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""connected"",""Value"":{""Test"":""download"",""Server"":""ndt-mlab1-mia02.mlab-oti.measurem"
+2026-03-13T04:46:51Z,2026-03-13,home,netflix_fast,,,,,,,,,false,"fast-cli exited 1: [1m[43m[30m
+  Degraded performance warning:[0m[33m
+  Launching Chrome on Mac Silicon (arm64) from an x64 Node installation results in
+  Rosetta translating the Chrome binary, e"
+2026-03-13T04:55:59.291358Z,2026-03-13,home,ookla,181.71,32.12,43.205,,"Miami, FL ServerPronto",Comcast Cable,speedtest-cli,2.1.3,true,
+2026-03-13T04:57:04Z,2026-03-13,home,mlab,178.22,20.97,13.54,,ndt-mlab3-mia04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-13T04:57:28Z,2026-03-13,home,netflix_fast,170.0,33.0,22.0,111.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-03-13T04:58:37.200099Z,2026-03-13,home,ookla,184.03,31.32,28.943,,"Miami, FL KamaTera, Inc.",Comcast Cable,speedtest-cli,2.1.3,true,
+2026-03-13T04:59:36Z,2026-03-13,home,mlab,228.53,15.5,13.63,,ndt-mlab1-mia04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-13T04:59:59Z,2026-03-13,home,netflix_fast,220.0,35.0,19.0,45.0,"Miami, US",,fast-cli,5.2.0,true,

@@ -1,0 +1,53 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest-cli",
+  "tool_version": "2.1.3",
+  "timestamp": "2026-03-13T04:58:37.200099Z",
+  "download_mbps": 184.03,
+  "upload_mbps": 31.32,
+  "latency_ms": 28.943,
+  "buffer_bloat_ms": null,
+  "server_name": "Miami, FL KamaTera, Inc.",
+  "isp": "Comcast Cable",
+  "server": {
+    "name": "Miami, FL",
+    "sponsor": "KamaTera, Inc.",
+    "host": "speedtest.us-mi2.kamatera.com:8080",
+    "id": "65461"
+  },
+  "client_isp": "Comcast Cable",
+  "raw": {
+    "download": 184027417.53714618,
+    "upload": 31317904.350407645,
+    "ping": 28.943,
+    "server": {
+      "url": "http://speedtest.us-mi2.kamatera.com:8080/speedtest/upload.php",
+      "lat": "25.7878",
+      "lon": "-80.2242",
+      "name": "Miami, FL",
+      "country": "United States",
+      "cc": "US",
+      "sponsor": "KamaTera, Inc.",
+      "id": "65461",
+      "host": "speedtest.us-mi2.kamatera.com:8080",
+      "d": 22.462816528487306,
+      "latency": 28.943
+    },
+    "timestamp": "2026-03-13T04:58:37.200099Z",
+    "bytes_sent": 43720704,
+    "bytes_received": 232079452,
+    "share": null,
+    "client": {
+      "ip": "73.1.96.227",
+      "lat": "25.6666",
+      "lon": "-80.4036",
+      "isp": "Comcast Cable",
+      "isprating": "3.7",
+      "rating": "0",
+      "ispdlavg": "0",
+      "ispulavg": "0",
+      "loggedin": "0",
+      "country": "US"
+    }
+  }
+}

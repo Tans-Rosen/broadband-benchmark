@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.broadband-benchmark.daily</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Library/Frameworks/Python.framework/Versions/3.12/bin/python3</string>
+    <string>/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py</string>
+  </array>
+
+  <!-- Run once daily at 12:00 PM noon.
+       If the Mac is asleep at noon, launchd will run the job the next time
+       the Mac wakes up that day. The Mac does NOT need to be open at noon
+       exactly — but it must be opened at some point during the day. -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>12</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+
+  <key>StandardOutPath</key>
+  <string>/Users/tansrosen/Desktop/broadband-benchmark/logs/daily.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/tansrosen/Desktop/broadband-benchmark/logs/daily.err</string>
+
+  <!-- Do not run immediately on launchctl load -->
+  <key>RunAtLoad</key>
+  <false/>
+
+  <!-- Ensure all tool binaries are on PATH -->
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/Users/tansrosen/go-workspace/bin:/usr/local/bin:/Users/tansrosen/X/newenv/bin:/usr/bin:/bin</string>
+  </dict>
+</dict>
+</plist>
