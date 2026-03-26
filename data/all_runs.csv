@@ -13,3 +13,80 @@ stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
 2026-03-13T04:58:37.200099Z,2026-03-13,home,ookla,184.03,31.32,28.943,,"Miami, FL KamaTera, Inc.",Comcast Cable,speedtest-cli,2.1.3,true,
 2026-03-13T04:59:36Z,2026-03-13,home,mlab,228.53,15.5,13.63,,ndt-mlab1-mia04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
 2026-03-13T04:59:59Z,2026-03-13,home,netflix_fast,220.0,35.0,19.0,45.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-03-13T16:03:02Z,2026-03-13,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden"
+2026-03-13T16:22:41Z,2026-03-13,home,mlab,24.55,20.62,11.78,,ndt-mlab1-mia04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-13T17:03:13Z,2026-03-13,home,netflix_fast,180.0,35.0,20.0,62.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-03-14T16:15:17.959378Z,2026-03-14,home,ookla,51.72,13.02,57.772,,"Miami, FL Angola Cables",Comcast Cable,speedtest-cli,2.1.3,true,
+2026-03-14T20:14:21Z,2026-03-14,home,mlab,15.84,,11.62,,ndt-mlab3-mia05.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-14T22:21:19Z,2026-03-14,home,netflix_fast,190.0,23.0,17.0,72.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-03-15T16:28:45.540853Z,2026-03-15,home,ookla,35.57,5.3,112.458,,"Miami, FL KamaTera, Inc.",Comcast Cable,speedtest-cli,2.1.3,true,
+2026-03-15T17:32:23Z,2026-03-15,home,mlab,114.59,24.89,12.78,,ndt-mlab1-mia04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-15T17:34:24Z,2026-03-15,home,netflix_fast,210.0,32.0,18.0,64.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-03-16T16:04:21Z,2026-03-16,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden"
+2026-03-16T16:39:16Z,2026-03-16,home,mlab,71.18,34.81,11.89,,ndt-mlab2-mia05.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-16T16:39:16Z,2026-03-16,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Protocol error (Runtime.callFunctionOn): Target closed
+2026-03-17T16:18:01.183681Z,2026-03-17,home,ookla,130.54,11.68,38.148,,"Miami, FL Opticaltel",Comcast Cable,speedtest-cli,2.1.3,true,
+2026-03-17T16:19:29Z,2026-03-17,home,mlab,163.86,26.86,13.11,,ndt-mlab2-mia02.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-17T16:19:56Z,2026-03-17,home,netflix_fast,230.0,32.0,17.0,115.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-03-18T16:04:05Z,2026-03-18,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden"
+2026-03-18T16:49:56Z,2026-03-18,home,mlab,76.05,,13.7,,ndt-mlab2-mia02.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-18T16:49:56Z,2026-03-18,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Navigation timeout of 30000 ms exceeded
+2026-03-19T16:34:34Z,2026-03-19,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2026-03-19T16:34:35Z,2026-03-19,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-19T16:34:35Z,2026-03-19,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-03-20T16:01:56Z,2026-03-20,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden"
+2026-03-20T16:02:22Z,2026-03-20,home,mlab,364.68,32.42,7.61,,ndt-mlab2-lga08.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-20T16:02:22Z,2026-03-20,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Attempted to use detached Frame 'C2CC4BD02DA0637A5430320DB093C418'.
+2026-03-21T16:02:17Z,2026-03-21,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2026-03-21T16:02:18Z,2026-03-21,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-21T16:02:18Z,2026-03-21,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-03-22T16:00:03Z,2026-03-22,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2026-03-22T16:00:03Z,2026-03-22,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-22T16:00:03Z,2026-03-22,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-03-23T16:01:54Z,2026-03-23,home,ookla,,,,,,,,,false,"speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden"
+2026-03-23T16:02:39Z,2026-03-23,home,mlab,464.18,33.82,10.65,,ndt-mlab2-lga04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-23T16:34:17Z,2026-03-23,home,netflix_fast,870.0,28.0,14.0,61.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-03-23T20:05:13.229358Z,2026-03-23,home,ookla,580.58,33.16,31.973,,"Albany, NY Greenlight Networks",Spectrum,speedtest-cli,2.1.3,true,
+2026-03-23T20:06:22Z,2026-03-23,home,mlab,778.02,35.28,6.06,,ndt-mlab3-lga05.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-23T20:06:46Z,2026-03-23,home,netflix_fast,950.0,35.0,15.0,31.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-03-23T20:39:22Z,2026-03-23,home,ookla,63.51,36.47,14.89,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-23T20:39:43Z,2026-03-23,home,mlab,261.2,33.47,6.31,,ndt-mlab2-lga06.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-23T20:40:11Z,2026-03-23,home,netflix_fast,150.0,34.0,16.0,17.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-03-23T20:40:42Z,2026-03-23,home,ookla,49.98,35.55,14.663,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-23T20:41:02Z,2026-03-23,home,mlab,349.48,35.35,12.0,,ndt-mlab1-lga04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-23T20:41:32Z,2026-03-23,home,netflix_fast,120.0,32.0,13.0,27.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-03-23T20:45:34Z,2026-03-23,home,ookla,942.66,36.78,15.223,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-23T20:45:55Z,2026-03-23,home,mlab,739.17,35.81,8.06,,ndt-mlab2-lga08.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-23T20:46:23Z,2026-03-23,home,netflix_fast,920.0,35.0,14.0,36.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-03-23T20:50:37Z,2026-03-23,home,ookla,832.64,36.49,21.569,,"WebNX Inc New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-23T20:50:58Z,2026-03-23,home,mlab,444.06,35.85,8.09,,ndt-mlab3-lga06.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-23T20:51:21Z,2026-03-23,home,netflix_fast,910.0,36.0,13.0,39.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-03-23T20:55:32Z,2026-03-23,home,ookla,926.53,36.14,15.464,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-23T20:55:52Z,2026-03-23,home,mlab,786.27,34.79,8.48,,ndt-mlab2-lga08.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-23T20:56:15Z,2026-03-23,home,netflix_fast,910.0,36.0,13.0,27.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-03-24T16:00:29Z,2026-03-24,home,ookla,880.29,36.49,14.035,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-24T16:00:50Z,2026-03-24,home,mlab,761.99,36.11,7.7,,ndt-mlab3-lga08.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-24T16:01:26Z,2026-03-24,home,netflix_fast,430.0,31.0,13.0,22.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-03-25T16:42:15Z,2026-03-25,home,ookla,,,,,,,,,false,"speedtest exited 2: {""type"":""log"",""timestamp"":""2026-03-25T16:42:16Z"",""message"":""Error: [8] nodename nor servname provided, or not known"",""level"":""error""}
+{""type"":""log"",""timestamp"":""2026-03-25T16:42:16"
+2026-03-25T16:42:16Z,2026-03-25,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-25T16:42:16Z,2026-03-25,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-03-26T00:22:33Z,2026-03-26,home,ookla,685.63,36.4,16.586,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-26T00:22:54Z,2026-03-26,home,mlab,376.04,31.13,9.08,,ndt-mlab2-lga06.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-26T00:23:18Z,2026-03-26,home,netflix_fast,710.0,34.0,9.0,34.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,

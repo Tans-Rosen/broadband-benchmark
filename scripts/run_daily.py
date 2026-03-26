@@ -6,6 +6,10 @@ Runs all three platform collectors in sequence and writes results to:
   - data/all_runs.csv       (master flat CSV, one row per platform run)
   - data/raw/YYYY-MM-DD/    (individual JSON files, one per platform)
 
+Retry logic: launchd fires this script at 12:00, 13:00, 17:00, and 20:00.
+  - The noon run attempts all platforms, then immediately retries any that fail.
+  - The 13:00, 17:00, and 20:00 runs skip platforms that already succeeded today.
+
 Usage:
   python3 run_daily.py                    # location defaults to "home"
   python3 run_daily.py --location campus
@@ -45,6 +49,14 @@ CSV_HEADER = [
 
 VALID_LOCATIONS = {"home", "campus", "coffee"}
 
+COLLECTORS = ["collect_ookla", "collect_mlab", "collect_netflix"]
+
+PLATFORM_MAP = {
+    "collect_ookla": "ookla",
+    "collect_mlab": "mlab",
+    "collect_netflix": "netflix_fast",
+}
+
 
 def utcnow():
     return datetime.datetime.now(datetime.timezone.utc)
@@ -72,6 +84,19 @@ def append_csv_row(row_dict):
     with open(CSV_PATH, "a", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=CSV_HEADER, extrasaction="ignore")
         writer.writerow(row_dict)
+
+
+def already_succeeded_today(platform, date_str):
+    """Return True if this platform already has a successful run for date_str."""
+    if not os.path.exists(CSV_PATH):
+        return False
+    with open(CSV_PATH, newline="") as f:
+        for row in csv.DictReader(f):
+            if (row.get("date") == date_str
+                    and row.get("platform") == platform
+                    and row.get("run_success") == "true"):
+                return True
+    return False
 
 
 def save_raw_json(data, platform, date_str, raw_dir):
@@ -125,13 +150,7 @@ def run_collector(module_name, location, date_str, raw_dir):
         print(f"  [{module_name}] FAILED — {err}", file=sys.stderr)
         traceback.print_exc(file=sys.stderr)
 
-        # Determine platform name from module name for the failure row
-        platform_map = {
-            "collect_ookla": "ookla",
-            "collect_mlab": "mlab",
-            "collect_netflix": "netflix_fast",
-        }
-        platform = platform_map.get(module_name, module_name)
+        platform = PLATFORM_MAP.get(module_name, module_name)
 
         return {
             "timestamp": timestamp,
@@ -151,6 +170,16 @@ def run_collector(module_name, location, date_str, raw_dir):
         }
 
 
+def run_pending(collectors, location, date_str, raw_dir):
+    """Run the given collectors and return their result rows."""
+    results = []
+    for collector in collectors:
+        row = run_collector(collector, location, date_str, raw_dir)
+        append_csv_row(row)
+        results.append(row)
+    return results
+
+
 def main():
     parser = argparse.ArgumentParser(description="Run daily broadband benchmark.")
     parser.add_argument(
@@ -168,19 +197,31 @@ def main():
 
     print(f"=== Broadband Benchmark — {date_str} — location: {location} ===")
 
-    collectors = ["collect_ookla", "collect_mlab", "collect_netflix"]
-    results = []
+    # Skip platforms that already have a successful run today (handles 1pm/5pm/8pm retries)
+    pending = [c for c in COLLECTORS if not already_succeeded_today(PLATFORM_MAP[c], date_str)]
 
-    for collector in collectors:
-        row = run_collector(collector, location, date_str, raw_dir)
-        append_csv_row(row)
-        results.append(row)
+    if not pending:
+        print("All platforms already succeeded today — nothing to do.")
+        return
 
-    successes = sum(1 for r in results if r["run_success"] == "true")
-    print(f"\n{successes}/{len(results)} platforms succeeded.")
+    results = run_pending(pending, location, date_str, raw_dir)
+
+    # Immediate retry: if this is the first attempt for any platform (i.e. no prior
+    # success existed when we started), retry failures once right now.
+    failed = [r for r in results if r["run_success"] != "true"]
+    if failed:
+        failed_modules = [m for m in pending if PLATFORM_MAP[m] in {r["platform"] for r in failed}]
+        print(f"\nRetrying {len(failed_modules)} failed platform(s) immediately...")
+        retry_results = run_pending(failed_modules, location, date_str, raw_dir)
+        results.extend(retry_results)
+
+    all_results = results
+    successes = sum(1 for r in all_results if r["run_success"] == "true")
+    attempts = len(all_results)
+    print(f"\n{successes}/{len(pending)} platforms succeeded ({attempts} total attempts).")
     print(f"CSV: {os.path.relpath(CSV_PATH, PROJECT_ROOT)}")
 
-    if successes < len(results):
+    if successes < len(pending):
         sys.exit(1)
 
 

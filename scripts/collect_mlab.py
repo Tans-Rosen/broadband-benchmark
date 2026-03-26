@@ -103,30 +103,37 @@ def _parse_human_output(output):
 
 def collect():
     """Run ndt7-client and return a normalized result dict."""
-    result = subprocess.run(
-        [NDT7_BIN, "-format", "json"],
-        capture_output=True,
-        text=True,
-        timeout=180,
-    )
+    download_mbps = upload_mbps = latency_ms = server_name = None
+    last_stdout = last_stderr = ""
 
-    # ndt7-client writes all output to stdout with -format json
-    combined = result.stdout + "\n" + result.stderr
+    for attempt in range(2):
+        result = subprocess.run(
+            [NDT7_BIN, "-format", "json"],
+            capture_output=True,
+            text=True,
+            timeout=180,
+        )
+        last_stdout, last_stderr = result.stdout, result.stderr
 
-    download_mbps, upload_mbps, latency_ms, server_name = _parse_json_lines(combined)
+        # ndt7-client writes all output to stdout with -format json
+        combined = result.stdout + "\n" + result.stderr
+        download_mbps, upload_mbps, latency_ms, server_name = _parse_json_lines(combined)
 
-    # Fallback to human-readable parsing if JSON parse yielded nothing
-    if download_mbps is None or upload_mbps is None:
-        dl, ul = _parse_human_output(combined)
-        if download_mbps is None:
-            download_mbps = dl
-        if upload_mbps is None:
-            upload_mbps = ul
+        # Fallback to human-readable parsing if JSON parse yielded nothing
+        if download_mbps is None or upload_mbps is None:
+            dl, ul = _parse_human_output(combined)
+            if download_mbps is None:
+                download_mbps = dl
+            if upload_mbps is None:
+                upload_mbps = ul
+
+        if download_mbps is not None:
+            break
 
     if download_mbps is None:
         raise RuntimeError(
             f"Failed to parse download speed from ndt7-client output.\n"
-            f"stdout: {result.stdout[:500]}\nstderr: {result.stderr[:500]}"
+            f"stdout: {last_stdout[:500]}\nstderr: {last_stderr[:500]}"
         )
 
     timestamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

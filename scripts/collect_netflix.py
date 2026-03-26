@@ -20,17 +20,19 @@ FAST_SCRIPT = "/Users/tansrosen/node-arm64-global/bin/fast"
 
 def collect():
     """Run fast-cli and return a normalized result dict."""
-    result = subprocess.run(
-        [NODE_ARM64_BIN, FAST_SCRIPT, "--upload", "--json"],
-        capture_output=True,
-        text=True,
-        timeout=180,
-    )
-
-    if result.returncode != 0:
-        raise RuntimeError(
-            f"fast-cli exited {result.returncode}: {result.stderr.strip()}"
+    last_error = None
+    for attempt in range(2):
+        result = subprocess.run(
+            [NODE_ARM64_BIN, FAST_SCRIPT, "--upload", "--json"],
+            capture_output=True,
+            text=True,
+            timeout=180,
         )
+        if result.returncode == 0:
+            break
+        last_error = f"fast-cli exited {result.returncode}: {result.stderr.strip()}"
+    else:
+        raise RuntimeError(last_error)
 
     raw = json.loads(result.stdout.strip())
 

@@ -1,0 +1,32 @@
+{
+  "platform": "netflix_fast",
+  "tool": "fast-cli",
+  "tool_version": "5.2.0",
+  "timestamp": "2026-03-17T16:19:56Z",
+  "download_mbps": 230.0,
+  "upload_mbps": 32.0,
+  "latency_ms": 17.0,
+  "buffer_bloat_ms": 115.0,
+  "server_name": "Miami, US",
+  "isp": "",
+  "server": {
+    "locations": [
+      "Miami, US"
+    ]
+  },
+  "raw": {
+    "downloadSpeed": 230,
+    "uploadSpeed": 32,
+    "downloadUnit": "Mbps",
+    "uploadUnit": "Mbps",
+    "downloaded": 230,
+    "uploaded": 30,
+    "latency": 17,
+    "bufferBloat": 115,
+    "userLocation": "West Palm Beach, US",
+    "serverLocations": [
+      "Miami, US"
+    ],
+    "userIp": "2601:58b:102:2620:4553:1323:d382:7c8"
+  }
+}

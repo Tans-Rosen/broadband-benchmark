@@ -1,0 +1,252 @@
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+  [collect_netflix] FAILED — fast-cli exited 1: Protocol error (Runtime.callFunctionOn): Target closed
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: fast-cli exited 1: Protocol error (Runtime.callFunctionOn): Target closed
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+  [collect_netflix] FAILED — fast-cli exited 1: Navigation timeout of 30000 ms exceeded
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: fast-cli exited 1: Navigation timeout of 30000 ms exceeded
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 127, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+  [collect_netflix] FAILED — fast-cli exited 1: Attempted to use detached Frame 'C2CC4BD02DA0637A5430320DB093C418'.
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: fast-cli exited 1: Attempted to use detached Frame 'C2CC4BD02DA0637A5430320DB093C418'.
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 127, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: <urlopen error [Errno 8] nodename nor servname provided, or not known>
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 127, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 23, in collect
+    raise RuntimeError(
+RuntimeError: speedtest-cli exited 1: Cannot retrieve speedtest configuration
+ERROR: HTTP Error 403: Forbidden
+  [collect_ookla] FAILED — speedtest exited 2: {"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Server Selection - Failed to find a working test server. (NoServers)","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: {"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Error: [8] nodename nor servname provided, or not known","level":"error"}
+{"type":"log","timestamp":"2026-03-25T16:42:16Z","message":"Server Selection - Failed to find a working test server. (NoServers)","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 97, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection

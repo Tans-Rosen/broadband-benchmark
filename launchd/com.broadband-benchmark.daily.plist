@@ -12,15 +12,16 @@
     <string>/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py</string>
   </array>
 
-  <!-- Run once daily at 12:00 PM noon.
-       If the Mac is asleep at noon, launchd will run the job the next time
-       the Mac wakes up that day. The Mac does NOT need to be open at noon
-       exactly — but it must be opened at some point during the day. -->
+  <!-- Primary run at 12:00 PM noon, plus retry passes at 1pm, 5pm, and 8pm.
+       Each run skips platforms that already succeeded earlier that day.
+       If the Mac is asleep at a scheduled time, launchd fires it on next wake. -->
   <key>StartCalendarInterval</key>
-  <dict>
-    <key>Hour</key><integer>12</integer>
-    <key>Minute</key><integer>0</integer>
-  </dict>
+  <array>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
 
   <key>StandardOutPath</key>
   <string>/Users/tansrosen/Desktop/broadband-benchmark/logs/daily.log</string>
@@ -36,7 +37,7 @@
   <key>EnvironmentVariables</key>
   <dict>
     <key>PATH</key>
-    <string>/Users/tansrosen/go-workspace/bin:/usr/local/bin:/Users/tansrosen/X/newenv/bin:/usr/bin:/bin</string>
+    <string>/Users/tansrosen/bin:/Users/tansrosen/go-workspace/bin:/usr/local/bin:/Users/tansrosen/X/newenv/bin:/usr/bin:/bin</string>
   </dict>
 </dict>
 </plist>

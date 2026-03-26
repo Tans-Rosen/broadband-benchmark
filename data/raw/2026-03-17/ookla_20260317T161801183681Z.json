@@ -1,0 +1,53 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest-cli",
+  "tool_version": "2.1.3",
+  "timestamp": "2026-03-17T16:18:01.183681Z",
+  "download_mbps": 130.54,
+  "upload_mbps": 11.68,
+  "latency_ms": 38.148,
+  "buffer_bloat_ms": null,
+  "server_name": "Miami, FL Opticaltel",
+  "isp": "Comcast Cable",
+  "server": {
+    "name": "Miami, FL",
+    "sponsor": "Opticaltel",
+    "host": "ookla.opticaltel.com:8080",
+    "id": "31169"
+  },
+  "client_isp": "Comcast Cable",
+  "raw": {
+    "download": 130535047.91506624,
+    "upload": 11684100.877680313,
+    "ping": 38.148,
+    "server": {
+      "url": "http://ookla.opticaltel.com:8080/speedtest/upload.php",
+      "lat": "25.7878",
+      "lon": "-80.2242",
+      "name": "Miami, FL",
+      "country": "United States",
+      "cc": "US",
+      "sponsor": "Opticaltel",
+      "id": "31169",
+      "host": "ookla.opticaltel.com:8080",
+      "d": 22.462816528487306,
+      "latency": 38.148
+    },
+    "timestamp": "2026-03-17T16:18:01.183681Z",
+    "bytes_sent": 26320896,
+    "bytes_received": 163380860,
+    "share": null,
+    "client": {
+      "ip": "73.1.96.227",
+      "lat": "25.6666",
+      "lon": "-80.4036",
+      "isp": "Comcast Cable",
+      "isprating": "3.7",
+      "rating": "0",
+      "ispdlavg": "0",
+      "ispulavg": "0",
+      "loggedin": "0",
+      "country": "US"
+    }
+  }
+}

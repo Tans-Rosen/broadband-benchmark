@@ -1,0 +1,53 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest-cli",
+  "tool_version": "2.1.3",
+  "timestamp": "2026-03-14T16:15:17.959378Z",
+  "download_mbps": 51.72,
+  "upload_mbps": 13.02,
+  "latency_ms": 57.772,
+  "buffer_bloat_ms": null,
+  "server_name": "Miami, FL Angola Cables",
+  "isp": "Comcast Cable",
+  "server": {
+    "name": "Miami, FL",
+    "sponsor": "Angola Cables",
+    "host": "miami.speedtest.angolacables.co.ao:8080",
+    "id": "58827"
+  },
+  "client_isp": "Comcast Cable",
+  "raw": {
+    "download": 51719031.122898854,
+    "upload": 13019040.462855076,
+    "ping": 57.772,
+    "server": {
+      "url": "http://miami.speedtest.angolacables.co.ao:8080/speedtest/upload.php",
+      "lat": "25.7878",
+      "lon": "-80.2242",
+      "name": "Miami, FL",
+      "country": "United States",
+      "cc": "US",
+      "sponsor": "Angola Cables",
+      "id": "58827",
+      "host": "miami.speedtest.angolacables.co.ao:8080",
+      "d": 22.462816528487306,
+      "latency": 57.772
+    },
+    "timestamp": "2026-03-14T16:15:17.959378Z",
+    "bytes_sent": 19030016,
+    "bytes_received": 87916496,
+    "share": null,
+    "client": {
+      "ip": "73.1.96.227",
+      "lat": "25.6666",
+      "lon": "-80.4036",
+      "isp": "Comcast Cable",
+      "isprating": "3.7",
+      "rating": "0",
+      "ispdlavg": "0",
+      "ispulavg": "0",
+      "loggedin": "0",
+      "country": "US"
+    }
+  }
+}
