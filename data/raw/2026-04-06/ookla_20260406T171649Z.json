@@ -1,0 +1,73 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest",
+  "tool_version": "1.2.0",
+  "timestamp": "2026-04-06T17:16:49Z",
+  "download_mbps": 51.09,
+  "upload_mbps": 49.31,
+  "latency_ms": 7.797,
+  "buffer_bloat_ms": null,
+  "server_name": "Elcrodigital New York City, NY",
+  "isp": "Columbia University",
+  "server": {
+    "name": "Elcrodigital",
+    "location": "New York City, NY",
+    "host": "speedtest.nyc.elcro.digital",
+    "id": 73073
+  },
+  "client_isp": "Columbia University",
+  "raw": {
+    "type": "result",
+    "timestamp": "2026-04-06T17:16:49Z",
+    "ping": {
+      "jitter": 21.102,
+      "latency": 7.797,
+      "low": 5.164,
+      "high": 80.942
+    },
+    "download": {
+      "bandwidth": 6385988,
+      "bytes": 73835195,
+      "elapsed": 15033,
+      "latency": {
+        "iqm": 50.612,
+        "low": 9.615,
+        "high": 658.531,
+        "jitter": 59.224
+      }
+    },
+    "upload": {
+      "bandwidth": 6164116,
+      "bytes": 69248892,
+      "elapsed": 14980,
+      "latency": {
+        "iqm": 678.546,
+        "low": 15.411,
+        "high": 2564.52,
+        "jitter": 221.964
+      }
+    },
+    "isp": "Columbia University",
+    "interface": {
+      "internalIp": "10.207.83.58",
+      "name": "en0",
+      "macAddr": "8E:1F:C1:A1:D7:25",
+      "isVpn": false,
+      "externalIp": "128.59.177.25"
+    },
+    "server": {
+      "id": 73073,
+      "host": "speedtest.nyc.elcro.digital",
+      "port": 8080,
+      "name": "Elcrodigital",
+      "location": "New York City, NY",
+      "country": "United States",
+      "ip": "172.82.88.179"
+    },
+    "result": {
+      "id": "13fe9151-329a-4eb1-a38f-15b67777402e",
+      "url": "https://www.speedtest.net/result/c/13fe9151-329a-4eb1-a38f-15b67777402e",
+      "persisted": true
+    }
+  }
+}

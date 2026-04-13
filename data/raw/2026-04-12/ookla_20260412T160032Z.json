@@ -1,0 +1,74 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest",
+  "tool_version": "1.2.0",
+  "timestamp": "2026-04-12T16:00:32Z",
+  "download_mbps": 127.4,
+  "upload_mbps": 29.65,
+  "latency_ms": 20.344,
+  "buffer_bloat_ms": null,
+  "server_name": "OceanHost New York, NY",
+  "isp": "Spectrum",
+  "server": {
+    "name": "OceanHost",
+    "location": "New York, NY",
+    "host": "ny1.ocean.host",
+    "id": 74127
+  },
+  "client_isp": "Spectrum",
+  "raw": {
+    "type": "result",
+    "timestamp": "2026-04-12T16:00:32Z",
+    "ping": {
+      "jitter": 5.929,
+      "latency": 20.344,
+      "low": 13.621,
+      "high": 27.091
+    },
+    "download": {
+      "bandwidth": 15925525,
+      "bytes": 187976396,
+      "elapsed": 12149,
+      "latency": {
+        "iqm": 43.307,
+        "low": 11.597,
+        "high": 303.968,
+        "jitter": 46.2
+      }
+    },
+    "upload": {
+      "bandwidth": 3706232,
+      "bytes": 33789496,
+      "elapsed": 9412,
+      "latency": {
+        "iqm": 52.421,
+        "low": 7.518,
+        "high": 1002.856,
+        "jitter": 60.56
+      }
+    },
+    "packetLoss": 0.9090909090909091,
+    "isp": "Spectrum",
+    "interface": {
+      "internalIp": "2603:7000:9600:1a9d:f1d0:944c:9884:9a0a",
+      "name": "en0",
+      "macAddr": "5A:32:0E:D1:12:0A",
+      "isVpn": false,
+      "externalIp": "2603:7000:9600:1a9d:f1d0:944c:9884:9a0a"
+    },
+    "server": {
+      "id": 74127,
+      "host": "ny1.ocean.host",
+      "port": 8080,
+      "name": "OceanHost",
+      "location": "New York, NY",
+      "country": "United States",
+      "ip": "2605:9880:300:1400:101:1650:5e2:1523"
+    },
+    "result": {
+      "id": "7d6f579e-ceea-4063-8128-d4185002601d",
+      "url": "https://www.speedtest.net/result/c/7d6f579e-ceea-4063-8128-d4185002601d",
+      "persisted": true
+    }
+  }
+}

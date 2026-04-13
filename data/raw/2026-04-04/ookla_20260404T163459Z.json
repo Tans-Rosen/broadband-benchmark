@@ -1,0 +1,73 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest",
+  "tool_version": "1.2.0",
+  "timestamp": "2026-04-04T16:34:59Z",
+  "download_mbps": 329.15,
+  "upload_mbps": 37.53,
+  "latency_ms": 29.197,
+  "buffer_bloat_ms": null,
+  "server_name": "Comcast Miami, FL",
+  "isp": "Comcast Cable",
+  "server": {
+    "name": "Comcast",
+    "location": "Miami, FL",
+    "host": "qoeookla-mimi-01.sys.comcast.net",
+    "id": 72487
+  },
+  "client_isp": "Comcast Cable",
+  "raw": {
+    "type": "result",
+    "timestamp": "2026-04-04T16:34:59Z",
+    "ping": {
+      "jitter": 36.174,
+      "latency": 29.197,
+      "low": 22.237,
+      "high": 152.95
+    },
+    "download": {
+      "bandwidth": 41144343,
+      "bytes": 311711489,
+      "elapsed": 7821,
+      "latency": {
+        "iqm": 124.302,
+        "low": 18.404,
+        "high": 1066.061,
+        "jitter": 71.24
+      }
+    },
+    "upload": {
+      "bandwidth": 4691873,
+      "bytes": 51826882,
+      "elapsed": 12236,
+      "latency": {
+        "iqm": 33.342,
+        "low": 17.802,
+        "high": 341.602,
+        "jitter": 16.494
+      }
+    },
+    "isp": "Comcast Cable",
+    "interface": {
+      "internalIp": "2601:58b:102:2620:6443:f211:5303:8605",
+      "name": "en0",
+      "macAddr": "F2:57:00:FE:AE:FD",
+      "isVpn": false,
+      "externalIp": "2601:58b:102:2620:6443:f211:5303:8605"
+    },
+    "server": {
+      "id": 72487,
+      "host": "qoeookla-mimi-01.sys.comcast.net",
+      "port": 8080,
+      "name": "Comcast",
+      "location": "Miami, FL",
+      "country": "United States",
+      "ip": "2001:558:fe2e:30c::7"
+    },
+    "result": {
+      "id": "f1892a59-e73c-4bde-9d85-5ee40f268cd8",
+      "url": "https://www.speedtest.net/result/c/f1892a59-e73c-4bde-9d85-5ee40f268cd8",
+      "persisted": true
+    }
+  }
+}

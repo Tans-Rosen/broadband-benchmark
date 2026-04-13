@@ -1,0 +1,73 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest",
+  "tool_version": "1.2.0",
+  "timestamp": "2026-04-08T20:03:58Z",
+  "download_mbps": 323.01,
+  "upload_mbps": 65.92,
+  "latency_ms": 9.046,
+  "buffer_bloat_ms": null,
+  "server_name": "Contabo Orangeburg, NY",
+  "isp": "Verizon Fios",
+  "server": {
+    "name": "Contabo",
+    "location": "Orangeburg, NY",
+    "host": "ony.speedtest.contabo.net",
+    "id": 55775
+  },
+  "client_isp": "Verizon Fios",
+  "raw": {
+    "type": "result",
+    "timestamp": "2026-04-08T20:03:58Z",
+    "ping": {
+      "jitter": 1.026,
+      "latency": 9.046,
+      "low": 8.055,
+      "high": 10.122
+    },
+    "download": {
+      "bandwidth": 40376503,
+      "bytes": 544010952,
+      "elapsed": 15004,
+      "latency": {
+        "iqm": 17.721,
+        "low": 11.576,
+        "high": 29.665,
+        "jitter": 4.234
+      }
+    },
+    "upload": {
+      "bandwidth": 8240241,
+      "bytes": 93682220,
+      "elapsed": 14991,
+      "latency": {
+        "iqm": 142.851,
+        "low": 12.409,
+        "high": 994.823,
+        "jitter": 111.978
+      }
+    },
+    "isp": "Verizon Fios",
+    "interface": {
+      "internalIp": "192.168.1.246",
+      "name": "en0",
+      "macAddr": "06:30:55:83:C7:D4",
+      "isVpn": false,
+      "externalIp": "100.37.224.42"
+    },
+    "server": {
+      "id": 55775,
+      "host": "ony.speedtest.contabo.net",
+      "port": 8080,
+      "name": "Contabo",
+      "location": "Orangeburg, NY",
+      "country": "United States",
+      "ip": "194.140.196.91"
+    },
+    "result": {
+      "id": "cff3d493-0d81-42f7-bdae-67cd736b31ef",
+      "url": "https://www.speedtest.net/result/c/cff3d493-0d81-42f7-bdae-67cd736b31ef",
+      "persisted": true
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest",
+  "tool_version": "1.2.0",
+  "timestamp": "2026-04-07T16:00:27Z",
+  "download_mbps": 527.48,
+  "upload_mbps": 33.88,
+  "latency_ms": 16.906,
+  "buffer_bloat_ms": null,
+  "server_name": "Elcrodigital New York City, NY",
+  "isp": "Spectrum",
+  "server": {
+    "name": "Elcrodigital",
+    "location": "New York City, NY",
+    "host": "speedtest.nyc.elcro.digital",
+    "id": 73073
+  },
+  "client_isp": "Spectrum",
+  "raw": {
+    "type": "result",
+    "timestamp": "2026-04-07T16:00:27Z",
+    "ping": {
+      "jitter": 3.224,
+      "latency": 16.906,
+      "low": 13.758,
+      "high": 21.43
+    },
+    "download": {
+      "bandwidth": 65934581,
+      "bytes": 689495708,
+      "elapsed": 13045,
+      "latency": {
+        "iqm": 43.621,
+        "low": 18.711,
+        "high": 268.65,
+        "jitter": 39.093
+      }
+    },
+    "upload": {
+      "bandwidth": 4235414,
+      "bytes": 35085568,
+      "elapsed": 8405,
+      "latency": {
+        "iqm": 28.993,
+        "low": 10.482,
+        "high": 141.585,
+        "jitter": 35.878
+      }
+    },
+    "packetLoss": 0,
+    "isp": "Spectrum",
+    "interface": {
+      "internalIp": "2603:7000:9600:1a9d:159b:d4b6:8871:d72",
+      "name": "en0",
+      "macAddr": "5A:32:0E:D1:12:0A",
+      "isVpn": false,
+      "externalIp": "2603:7000:9600:1a9d:159b:d4b6:8871:d72"
+    },
+    "server": {
+      "id": 73073,
+      "host": "speedtest.nyc.elcro.digital",
+      "port": 8080,
+      "name": "Elcrodigital",
+      "location": "New York City, NY",
+      "country": "United States",
+      "ip": "2602:f71e:210:1::a"
+    },
+    "result": {
+      "id": "7865e9bf-296a-47ae-ae9f-cbca6b62e723",
+      "url": "https://www.speedtest.net/result/c/7865e9bf-296a-47ae-ae9f-cbca6b62e723",
+      "persisted": true
+    }
+  }
+}

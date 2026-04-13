@@ -71,3 +71,133 @@ CSV: data/all_runs.csv
 CSV: data/all_runs.csv
 === Broadband Benchmark — 2026-03-26 — location: home ===
 All platforms already succeeded today — nothing to do.
+=== Broadband Benchmark — 2026-03-27 — location: home ===
+  [ookla] OK — down=584.59 Mbps  up=31.84 Mbps  latency=12.257 ms  → data/raw/2026-03-27/ookla_20260327T164259Z.json
+  [mlab] OK — down=302.49 Mbps  up=31.71 Mbps  latency=5.76 ms  → data/raw/2026-03-27/mlab_20260327T164320Z.json
+  [netflix_fast] OK — down=790.0 Mbps  up=25.0 Mbps  latency=16.0 ms  → data/raw/2026-03-27/netflix_fast_20260327T164408Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-03-28 — location: home ===
+  [mlab] OK — down=536.06 Mbps  up=None Mbps  latency=6.08 ms  → data/raw/2026-03-28/mlab_20260328T164653Z.json
+  [netflix_fast] OK — down=1200.0 Mbps  up=19.0 Mbps  latency=12.0 ms  → data/raw/2026-03-28/netflix_fast_20260328T192823Z.json
+
+Retrying 1 failed platform(s) immediately...
+
+2/3 platforms succeeded (4 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-03-29 — location: home ===
+
+Retrying 3 failed platform(s) immediately...
+
+0/3 platforms succeeded (6 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-03-30 — location: home ===
+  [mlab] OK — down=493.13 Mbps  up=None Mbps  latency=7.08 ms  → data/raw/2026-03-30/mlab_20260330T161357Z.json
+  [netflix_fast] OK — down=1200.0 Mbps  up=30.0 Mbps  latency=13.0 ms  → data/raw/2026-03-30/netflix_fast_20260330T161643Z.json
+
+Retrying 1 failed platform(s) immediately...
+  [ookla] OK — down=703.86 Mbps  up=33.44 Mbps  latency=34.806 ms  → data/raw/2026-03-30/ookla_20260330T161726Z.json
+
+3/3 platforms succeeded (4 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-03-31 — location: home ===
+
+Retrying 3 failed platform(s) immediately...
+
+0/3 platforms succeeded (6 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-01 — location: home ===
+  [ookla] OK — down=26.8 Mbps  up=35.4 Mbps  latency=24.174 ms  → data/raw/2026-04-01/ookla_20260401T160154Z.json
+  [mlab] OK — down=217.66 Mbps  up=30.16 Mbps  latency=13.39 ms  → data/raw/2026-04-01/mlab_20260401T160216Z.json
+  [netflix_fast] OK — down=89.0 Mbps  up=32.0 Mbps  latency=22.0 ms  → data/raw/2026-04-01/netflix_fast_20260401T160305Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-02 — location: home ===
+  [mlab] OK — down=44.03 Mbps  up=31.07 Mbps  latency=12.28 ms  → data/raw/2026-04-02/mlab_20260402T175201Z.json
+  [netflix_fast] OK — down=200.0 Mbps  up=20.0 Mbps  latency=23.0 ms  → data/raw/2026-04-02/netflix_fast_20260402T191132Z.json
+
+Retrying 1 failed platform(s) immediately...
+
+2/3 platforms succeeded (4 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-03 — location: home ===
+  [ookla] OK — down=337.54 Mbps  up=37.34 Mbps  latency=26.798 ms  → data/raw/2026-04-03/ookla_20260403T163254Z.json
+  [mlab] OK — down=342.47 Mbps  up=None Mbps  latency=12.92 ms  → data/raw/2026-04-03/mlab_20260403T164838Z.json
+  [netflix_fast] OK — down=280.0 Mbps  up=35.0 Mbps  latency=20.0 ms  → data/raw/2026-04-03/netflix_fast_20260403T164905Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-04 — location: home ===
+  [ookla] OK — down=329.15 Mbps  up=37.53 Mbps  latency=29.197 ms  → data/raw/2026-04-04/ookla_20260404T163459Z.json
+  [mlab] OK — down=305.62 Mbps  up=None Mbps  latency=13.63 ms  → data/raw/2026-04-04/mlab_20260404T172745Z.json
+  [netflix_fast] OK — down=250.0 Mbps  up=33.0 Mbps  latency=20.0 ms  → data/raw/2026-04-04/netflix_fast_20260404T173548Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-05 — location: home ===
+
+Retrying 3 failed platform(s) immediately...
+
+0/3 platforms succeeded (6 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-06 — location: home ===
+  [ookla] OK — down=51.09 Mbps  up=49.31 Mbps  latency=7.797 ms  → data/raw/2026-04-06/ookla_20260406T171649Z.json
+  [mlab] OK — down=52.67 Mbps  up=None Mbps  latency=5.92 ms  → data/raw/2026-04-06/mlab_20260406T172206Z.json
+
+Retrying 1 failed platform(s) immediately...
+
+2/3 platforms succeeded (4 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-07 — location: home ===
+  [ookla] OK — down=527.48 Mbps  up=33.88 Mbps  latency=16.906 ms  → data/raw/2026-04-07/ookla_20260407T160027Z.json
+  [mlab] OK — down=363.39 Mbps  up=33.58 Mbps  latency=8.37 ms  → data/raw/2026-04-07/mlab_20260407T160048Z.json
+  [netflix_fast] OK — down=890.0 Mbps  up=30.0 Mbps  latency=13.0 ms  → data/raw/2026-04-07/netflix_fast_20260407T160114Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-08 — location: home ===
+  [mlab] OK — down=16.62 Mbps  up=None Mbps  latency=7.82 ms  → data/raw/2026-04-08/mlab_20260408T175221Z.json
+  [netflix_fast] OK — down=110.0 Mbps  up=78.0 Mbps  latency=8.0 ms  → data/raw/2026-04-08/netflix_fast_20260408T190844Z.json
+
+Retrying 1 failed platform(s) immediately...
+  [ookla] OK — down=323.01 Mbps  up=65.92 Mbps  latency=9.046 ms  → data/raw/2026-04-08/ookla_20260408T200358Z.json
+
+3/3 platforms succeeded (4 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-09 — location: home ===
+  [ookla] OK — down=246.68 Mbps  up=127.64 Mbps  latency=9.992 ms  → data/raw/2026-04-09/ookla_20260409T160328Z.json
+  [mlab] OK — down=302.02 Mbps  up=152.94 Mbps  latency=4.77 ms  → data/raw/2026-04-09/mlab_20260409T163149Z.json
+  [netflix_fast] OK — down=320.0 Mbps  up=90.0 Mbps  latency=7.0 ms  → data/raw/2026-04-09/netflix_fast_20260409T163234Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-10 — location: home ===
+  [ookla] OK — down=828.94 Mbps  up=35.7 Mbps  latency=15.374 ms  → data/raw/2026-04-10/ookla_20260410T160030Z.json
+  [mlab] OK — down=489.18 Mbps  up=21.08 Mbps  latency=8.7 ms  → data/raw/2026-04-10/mlab_20260410T160051Z.json
+  [netflix_fast] OK — down=530.0 Mbps  up=28.0 Mbps  latency=14.0 ms  → data/raw/2026-04-10/netflix_fast_20260410T160120Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-11 — location: home ===
+  [mlab] OK — down=11.16 Mbps  up=None Mbps  latency=14.0 ms  → data/raw/2026-04-11/mlab_20260411T163053Z.json
+  [netflix_fast] OK — down=990.0 Mbps  up=22.0 Mbps  latency=12.0 ms  → data/raw/2026-04-11/netflix_fast_20260411T200700Z.json
+
+Retrying 1 failed platform(s) immediately...
+
+2/3 platforms succeeded (4 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-12 — location: home ===
+  [ookla] OK — down=127.4 Mbps  up=29.65 Mbps  latency=20.344 ms  → data/raw/2026-04-12/ookla_20260412T160032Z.json
+  [mlab] OK — down=591.88 Mbps  up=31.72 Mbps  latency=8.07 ms  → data/raw/2026-04-12/mlab_20260412T160052Z.json
+  [netflix_fast] OK — down=1000.0 Mbps  up=34.0 Mbps  latency=14.0 ms  → data/raw/2026-04-12/netflix_fast_20260412T160120Z.json
+
+3/3 platforms succeeded (3 total attempts).
+CSV: data/all_runs.csv
+=== Broadband Benchmark — 2026-04-13 — location: home ===
+
+Retrying 3 failed platform(s) immediately...
+
+0/3 platforms succeeded (6 total attempts).
+CSV: data/all_runs.csv

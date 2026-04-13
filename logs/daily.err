@@ -250,3 +250,458 @@ Traceback (most recent call last):
   File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
     raise RuntimeError(last_error)
 RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: [2026-03-29 12:01:44.706] [error] Trying to get interface information on non-initialized socket.
+[2026-03-29 12:01:44.713] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-03-29 12:01:44.713] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-03-29 12:01:44.713] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-03-29 12:01:44.713] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-03-29T16:01:44Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: [2026-03-29 12:01:44.706] [error] Trying to get interface information on non-initialized socket.
+[2026-03-29 12:01:44.713] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-03-29 12:01:44.713] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-03-29 12:01:44.713] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-03-29 12:01:44.713] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-03-29T16:01:44Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: [2026-03-31 12:30:01.233] [error] Trying to get interface information on non-initialized socket.
+[2026-03-31 12:30:03.661] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-03-31 12:30:03.661] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-03-31 12:30:03.662] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-03-31 12:30:03.662] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-03-31T16:30:03Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: [2026-03-31 12:30:01.233] [error] Trying to get interface information on non-initialized socket.
+[2026-03-31 12:30:03.661] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-03-31 12:30:03.661] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-03-31 12:30:03.662] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-03-31 12:30:03.662] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-03-31T16:30:03Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: [2026-03-31 12:30:05.821] [error] Trying to get interface information on non-initialized socket.
+[2026-03-31 12:30:05.838] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-03-31 12:30:05.839] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-03-31 12:30:05.839] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-03-31 12:30:05.839] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-03-31T16:30:05Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: [2026-03-31 12:30:05.821] [error] Trying to get interface information on non-initialized socket.
+[2026-03-31 12:30:05.838] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-03-31 12:30:05.839] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-03-31 12:30:05.839] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-03-31 12:30:05.839] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-03-31T16:30:05Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: [2026-04-05 12:07:55.743] [error] Trying to get interface information on non-initialized socket.
+[2026-04-05 12:07:55.791] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-04-05 12:07:55.791] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-04-05 12:07:55.792] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-04-05 12:07:55.792] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-04-05T16:07:55Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: [2026-04-05 12:07:55.743] [error] Trying to get interface information on non-initialized socket.
+[2026-04-05 12:07:55.791] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-04-05 12:07:55.791] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-04-05 12:07:55.792] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-04-05 12:07:55.792] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-04-05T16:07:55Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: [2026-04-05 12:07:56.728] [error] Trying to get interface information on non-initialized socket.
+[2026-04-05 12:07:56.736] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-04-05 12:07:56.736] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-04-05 12:07:56.736] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-04-05 12:07:56.736] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-04-05T16:07:56Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: [2026-04-05 12:07:56.728] [error] Trying to get interface information on non-initialized socket.
+[2026-04-05 12:07:56.736] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-04-05 12:07:56.736] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-04-05 12:07:56.736] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-04-05 12:07:56.736] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-04-05T16:07:56Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_netflix] FAILED — Command '['/Users/tansrosen/node-arm64/bin/node', '/Users/tansrosen/node-arm64-global/bin/fast', '--upload', '--json']' timed out after 180 seconds
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 25, in collect
+    result = subprocess.run(
+             ^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 2109, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/Users/tansrosen/node-arm64/bin/node', '/Users/tansrosen/node-arm64-global/bin/fast', '--upload', '--json']' timed out after 180 seconds
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: 
+  [collect_ookla] FAILED — speedtest exited 2: {"type":"log","timestamp":"2026-04-13T16:08:19Z","message":"Error: [61] Connection refused","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: {"type":"log","timestamp":"2026-04-13T16:08:19Z","message":"Error: [61] Connection refused","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection
+  [collect_ookla] FAILED — speedtest exited 2: [2026-04-13 12:08:41.694] [error] Trying to get interface information on non-initialized socket.
+[2026-04-13 12:08:41.706] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-04-13 12:08:41.706] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-04-13 12:08:41.706] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-04-13 12:08:41.706] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-04-13T16:08:41Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_ookla.py", line 31, in collect
+    raise RuntimeError(
+RuntimeError: speedtest exited 2: [2026-04-13 12:08:41.694] [error] Trying to get interface information on non-initialized socket.
+[2026-04-13 12:08:41.706] [error] Configuration - The Internet connection appears to be offline. (NoNetworkConnection)
+[2026-04-13 12:08:41.706] [error] Configuration - Cannot retrieve configuration document (0)
+[2026-04-13 12:08:41.706] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+[2026-04-13 12:08:41.706] [error] ConfigurationError - Could not retrieve or read configuration (Configuration)
+{"type":"log","timestamp":"2026-04-13T16:08:41Z","message":"Configuration - Could not retrieve or read configuration (ConfigurationError)","level":"error"}
+  [collect_mlab] FAILED — Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_mlab.py", line 134, in collect
+    raise RuntimeError(
+RuntimeError: Failed to parse download speed from ndt7-client output.
+stdout: {"Key":"starting","Value":{"Test":"download"}}
+{"Key":"error","Value":{"Test":"download","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"complete","Value":{"Test":"download"}}
+{"Key":"starting","Value":{"Test":"upload"}}
+{"Key":"error","Value":{"Test":"upload","Failure":"Get \"https://locate.measurementlab.net/v2/nearest/ndt/ndt7\": dial tcp: lookup locate.measurementlab.net: no such host"}}
+{"Key":"com
+stderr: 
+  [collect_netflix] FAILED — fast-cli exited 1: Please check your internet connection
+Traceback (most recent call last):
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/run_daily.py", line 122, in run_collector
+    data = mod.collect()
+           ^^^^^^^^^^^^^
+  File "/Users/tansrosen/Desktop/broadband-benchmark/scripts/collect_netflix.py", line 35, in collect
+    raise RuntimeError(last_error)
+RuntimeError: fast-cli exited 1: Please check your internet connection

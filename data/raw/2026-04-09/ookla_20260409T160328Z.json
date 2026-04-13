@@ -1,0 +1,74 @@
+{
+  "platform": "ookla",
+  "tool": "speedtest",
+  "tool_version": "1.2.0",
+  "timestamp": "2026-04-09T16:03:28Z",
+  "download_mbps": 246.68,
+  "upload_mbps": 127.64,
+  "latency_ms": 9.992,
+  "buffer_bloat_ms": null,
+  "server_name": "Optimum Online Hicksville, NY",
+  "isp": "Verizon Fios",
+  "server": {
+    "name": "Optimum Online",
+    "location": "Hicksville, NY",
+    "host": "speedtest01.srv.hcvlny.alticeusa.net",
+    "id": 62462
+  },
+  "client_isp": "Verizon Fios",
+  "raw": {
+    "type": "result",
+    "timestamp": "2026-04-09T16:03:28Z",
+    "ping": {
+      "jitter": 2.277,
+      "latency": 9.992,
+      "low": 8.338,
+      "high": 12.789
+    },
+    "download": {
+      "bandwidth": 30835387,
+      "bytes": 260218131,
+      "elapsed": 8307,
+      "latency": {
+        "iqm": 25.921,
+        "low": 11.729,
+        "high": 68.803,
+        "jitter": 11.559
+      }
+    },
+    "upload": {
+      "bandwidth": 15955154,
+      "bytes": 188159729,
+      "elapsed": 14870,
+      "latency": {
+        "iqm": 222.422,
+        "low": 16.007,
+        "high": 888.759,
+        "jitter": 81.339
+      }
+    },
+    "packetLoss": 0,
+    "isp": "Verizon Fios",
+    "interface": {
+      "internalIp": "192.168.1.246",
+      "name": "en0",
+      "macAddr": "06:30:55:83:C7:D4",
+      "isVpn": false,
+      "externalIp": "100.37.224.42"
+    },
+    "server": {
+      "id": 62462,
+      "host": "speedtest01.srv.hcvlny.alticeusa.net",
+      "port": 8080,
+      "name": "Optimum Online",
+      "location": "Hicksville, NY",
+      "country": "United States",
+      "ip": "148.76.232.210"
+    },
+    "result": {
+      "id": "1026e6dc-970c-4847-8a34-bb9ce4de0814",
+      "url": "https://www.speedtest.net/result/c/1026e6dc-970c-4847-8a34-bb9ce4de0814",
+      "persisted": true
+    }
+  }
+}

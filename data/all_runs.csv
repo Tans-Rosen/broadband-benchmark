@@ -90,3 +90,97 @@ stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
 2026-03-26T00:22:33Z,2026-03-26,home,ookla,685.63,36.4,16.586,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
 2026-03-26T00:22:54Z,2026-03-26,home,mlab,376.04,31.13,9.08,,ndt-mlab2-lga06.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
 2026-03-26T00:23:18Z,2026-03-26,home,netflix_fast,710.0,34.0,9.0,34.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-03-27T16:42:59Z,2026-03-27,home,ookla,584.59,31.84,12.257,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-27T16:43:20Z,2026-03-27,home,mlab,302.49,31.71,5.76,,ndt-mlab2-lga05.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-27T16:44:08Z,2026-03-27,home,netflix_fast,790.0,25.0,16.0,45.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-03-28T16:01:31Z,2026-03-28,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-03-28T16:46:53Z,2026-03-28,home,mlab,536.06,,6.08,,ndt-mlab2-lga06.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-28T19:28:23Z,2026-03-28,home,netflix_fast,1200.0,19.0,12.0,47.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-03-28T19:28:23Z,2026-03-28,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-03-29T16:01:25Z,2026-03-29,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-03-29T16:01:44Z,2026-03-29,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-29T16:01:44Z,2026-03-29,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-03-29T16:01:44Z,2026-03-29,home,ookla,,,,,,,,,false,"speedtest exited 2: [2026-03-29 12:01:44.706] [error] Trying to get interface information on non-initialized socket.
+[2026-03-29 12:01:44.713] [error] Configuration - The Internet connection appears t"
+2026-03-29T16:01:44Z,2026-03-29,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-29T16:01:44Z,2026-03-29,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-03-30T16:00:18Z,2026-03-30,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-03-30T16:13:57Z,2026-03-30,home,mlab,493.13,,7.08,,ndt-mlab3-lga08.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-03-30T16:16:43Z,2026-03-30,home,netflix_fast,1200.0,30.0,13.0,38.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-03-30T16:17:26Z,2026-03-30,home,ookla,703.86,33.44,34.806,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-03-31T16:30:01Z,2026-03-31,home,ookla,,,,,,,,,false,"speedtest exited 2: [2026-03-31 12:30:01.233] [error] Trying to get interface information on non-initialized socket.
+[2026-03-31 12:30:03.661] [error] Configuration - The Internet connection appears t"
+2026-03-31T16:30:03Z,2026-03-31,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-31T16:30:03Z,2026-03-31,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-03-31T16:30:05Z,2026-03-31,home,ookla,,,,,,,,,false,"speedtest exited 2: [2026-03-31 12:30:05.821] [error] Trying to get interface information on non-initialized socket.
+[2026-03-31 12:30:05.838] [error] Configuration - The Internet connection appears t"
+2026-03-31T16:30:05Z,2026-03-31,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-03-31T16:30:05Z,2026-03-31,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-04-01T16:01:54Z,2026-04-01,home,ookla,26.8,35.4,24.174,,"ReliableSite Hosting Miami, FL",Comcast Cable,speedtest,1.2.0,true,
+2026-04-01T16:02:16Z,2026-04-01,home,mlab,217.66,30.16,13.39,,ndt-mlab2-mia04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-01T16:03:05Z,2026-04-01,home,netflix_fast,89.0,32.0,22.0,27.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-04-02T16:09:36Z,2026-04-02,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-04-02T17:52:01Z,2026-04-02,home,mlab,44.03,31.07,12.28,,ndt-mlab3-mia05.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-02T19:11:32Z,2026-04-02,home,netflix_fast,200.0,20.0,23.0,70.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-04-02T19:11:32Z,2026-04-02,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-04-03T16:32:54Z,2026-04-03,home,ookla,337.54,37.34,26.798,,"Hotwire Fision Boca Raton, FL",Comcast Cable,speedtest,1.2.0,true,
+2026-04-03T16:48:38Z,2026-04-03,home,mlab,342.47,,12.92,,ndt-mlab3-mia04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-03T16:49:05Z,2026-04-03,home,netflix_fast,280.0,35.0,20.0,163.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-04-04T16:34:59Z,2026-04-04,home,ookla,329.15,37.53,29.197,,"Comcast Miami, FL",Comcast Cable,speedtest,1.2.0,true,
+2026-04-04T17:27:45Z,2026-04-04,home,mlab,305.62,,13.63,,ndt-mlab1-mia05.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-04T17:35:48Z,2026-04-04,home,netflix_fast,250.0,33.0,20.0,75.0,"Miami, US",,fast-cli,5.2.0,true,
+2026-04-05T16:07:55Z,2026-04-05,home,ookla,,,,,,,,,false,"speedtest exited 2: [2026-04-05 12:07:55.743] [error] Trying to get interface information on non-initialized socket.
+[2026-04-05 12:07:55.791] [error] Configuration - The Internet connection appears t"
+2026-04-05T16:07:55Z,2026-04-05,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-04-05T16:07:55Z,2026-04-05,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-04-05T16:07:56Z,2026-04-05,home,ookla,,,,,,,,,false,"speedtest exited 2: [2026-04-05 12:07:56.728] [error] Trying to get interface information on non-initialized socket.
+[2026-04-05 12:07:56.736] [error] Configuration - The Internet connection appears t"
+2026-04-05T16:07:56Z,2026-04-05,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-04-05T16:07:56Z,2026-04-05,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-04-06T17:16:49Z,2026-04-06,home,ookla,51.09,49.31,7.797,,"Elcrodigital New York City, NY",Columbia University,speedtest,1.2.0,true,
+2026-04-06T17:22:06Z,2026-04-06,home,mlab,52.67,,5.92,,ndt-mlab3-lga04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-06T17:22:06Z,2026-04-06,home,netflix_fast,,,,,,,,,false,"Command '['/Users/tansrosen/node-arm64/bin/node', '/Users/tansrosen/node-arm64-global/bin/fast', '--upload', '--json']' timed out after 180 seconds"
+2026-04-06T17:44:12Z,2026-04-06,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-04-07T16:00:27Z,2026-04-07,home,ookla,527.48,33.88,16.906,,"Elcrodigital New York City, NY",Spectrum,speedtest,1.2.0,true,
+2026-04-07T16:00:48Z,2026-04-07,home,mlab,363.39,33.58,8.37,,ndt-mlab1-lga06.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-07T16:01:14Z,2026-04-07,home,netflix_fast,890.0,30.0,13.0,31.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-04-08T16:05:12Z,2026-04-08,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-04-08T17:52:21Z,2026-04-08,home,mlab,16.62,,7.82,,ndt-mlab3-lga06.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-08T19:08:44Z,2026-04-08,home,netflix_fast,110.0,78.0,8.0,479.0,"Secaucus, US, Newark, US",,fast-cli,5.2.0,true,
+2026-04-08T20:03:58Z,2026-04-08,home,ookla,323.01,65.92,9.046,,"Contabo Orangeburg, NY",Verizon Fios,speedtest,1.2.0,true,
+2026-04-09T16:03:28Z,2026-04-09,home,ookla,246.68,127.64,9.992,,"Optimum Online Hicksville, NY",Verizon Fios,speedtest,1.2.0,true,
+2026-04-09T16:31:49Z,2026-04-09,home,mlab,302.02,152.94,4.77,,ndt-mlab3-lga04.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-09T16:32:34Z,2026-04-09,home,netflix_fast,320.0,90.0,7.0,20.0,"Secaucus, US, Newark, US",,fast-cli,5.2.0,true,
+2026-04-10T16:00:30Z,2026-04-10,home,ookla,828.94,35.7,15.374,,"Spectrum New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-04-10T16:00:51Z,2026-04-10,home,mlab,489.18,21.08,8.7,,ndt-mlab1-lga08.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-10T16:01:20Z,2026-04-10,home,netflix_fast,530.0,28.0,14.0,53.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-04-11T16:02:52Z,2026-04-11,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-04-11T16:30:53Z,2026-04-11,home,mlab,11.16,,14.0,,ndt-mlab2-lga08.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-11T20:07:00Z,2026-04-11,home,netflix_fast,990.0,22.0,12.0,34.0,"Newark, US, New York, US",,fast-cli,5.2.0,true,
+2026-04-11T20:07:00Z,2026-04-11,home,ookla,,,,,,,,,false,speedtest exited 2: 
+2026-04-12T16:00:32Z,2026-04-12,home,ookla,127.4,29.65,20.344,,"OceanHost New York, NY",Spectrum,speedtest,1.2.0,true,
+2026-04-12T16:00:52Z,2026-04-12,home,mlab,591.88,31.72,8.07,,ndt-mlab1-lga05.mlab-oti.measurement-lab.org,,ndt7-client,v0.10.1,true,
+2026-04-12T16:01:20Z,2026-04-12,home,netflix_fast,1000.0,34.0,14.0,48.0,"New York, US, Newark, US",,fast-cli,5.2.0,true,
+2026-04-13T16:08:18Z,2026-04-13,home,ookla,,,,,,,,,false,"speedtest exited 2: {""type"":""log"",""timestamp"":""2026-04-13T16:08:19Z"",""message"":""Error: [61] Connection refused"",""level"":""error""}"
+2026-04-13T16:08:40Z,2026-04-13,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-04-13T16:08:40Z,2026-04-13,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
+2026-04-13T16:08:41Z,2026-04-13,home,ookla,,,,,,,,,false,"speedtest exited 2: [2026-04-13 12:08:41.694] [error] Trying to get interface information on non-initialized socket.
+[2026-04-13 12:08:41.706] [error] Configuration - The Internet connection appears t"
+2026-04-13T16:08:41Z,2026-04-13,home,mlab,,,,,,,,,false,"Failed to parse download speed from ndt7-client output.
+stdout: {""Key"":""starting"",""Value"":{""Test"":""download""}}
+{""Key"":""error"",""Value"":{""Test"":""download"",""Failure"":""Get \""https://locate.measurementlab."
+2026-04-13T16:08:41Z,2026-04-13,home,netflix_fast,,,,,,,,,false,fast-cli exited 1: Please check your internet connection
