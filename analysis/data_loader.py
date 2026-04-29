@@ -34,14 +34,11 @@ RESULTS_DIR.mkdir(exist_ok=True)
 #
 # Three distinct physical network environments appear in the data:
 #   • Home – Miami (Comcast)  Mar 13-22 and Apr 1-5
-#   • Home – NYC (Spectrum)   Feb 26, Mar 23-31, Apr 7, Apr 10-13
-#   • Columbia University     Apr 6
+#   • Home – NYC (Spectrum)   Mar 23-31, Apr 7, Apr 10-13
 #   • Verizon Fios            Apr 8-9
+# (Feb 26 and Columbia University excluded from visualizations — insufficient data)
 
 DATE_TO_CONTEXT: dict[str, str] = {
-    # Feb 26 early-test JSON files (standalone; not in CSV)
-    '2026-02-26': 'Home – NYC (Spectrum)',    # ISP=Spectrum; server=New York (MIRHosting)
-
     # March 13-22: Comcast Cable, Miami servers
     '2026-03-13': 'Home – Miami (Comcast)',   # ISP=Comcast Cable; servers: Miami ServerPronto, KamaTera
     '2026-03-14': 'Home – Miami (Comcast)',   # ISP=Comcast Cable; server: Miami Angola Cables
@@ -73,7 +70,6 @@ DATE_TO_CONTEXT: dict[str, str] = {
     '2026-04-05': 'Home – Miami (Comcast)',   # All failed; inferred from surrounding days
 
     # April 6-13: varied locations
-    '2026-04-06': 'Columbia University',      # ISP=Columbia University; server: Elcrodigital NYC
     '2026-04-07': 'Home – NYC (Spectrum)',    # ISP=Spectrum; server: Elcrodigital New York City, NY
     '2026-04-08': 'Verizon Fios',            # ISP=Verizon Fios; server: Contabo Orangeburg, NY
     '2026-04-09': 'Verizon Fios',            # ISP=Verizon Fios; server: Optimum Online Hicksville, NY
@@ -120,10 +116,9 @@ SERIES_MARKERS: dict[str, str] = {
 
 # Background shading for network-context bands
 CONTEXT_COLORS: dict[str, str] = {
-    'Home – Miami (Comcast)': '#FFF9C4',  # pale yellow
-    'Home – NYC (Spectrum)':  '#E3F2FD',  # pale blue
-    'Columbia University':    '#E8F5E9',  # pale green
-    'Verizon Fios':           '#F3E5F5',  # pale purple
+    'Home – Miami (Comcast)': '#FFA000',  # amber 700 — projector-visible gold
+    'Home – NYC (Spectrum)':  '#1976D2',  # blue 700  — projector-visible blue
+    'Verizon Fios':           '#7B1FA2',  # purple 700 — projector-visible purple
 }
 
 # ---------------------------------------------------------------------------
@@ -204,10 +199,13 @@ def load_all_data(success_only: bool = False) -> pd.DataFrame:
     csv_df['timestamp'] = pd.to_datetime(csv_df['timestamp'], format='mixed', utc=True)
     csv_df['date']      = pd.to_datetime(csv_df['date'])
 
-    feb26_df = _load_feb26_jsons()
-    df = pd.concat([feb26_df, csv_df], ignore_index=True)
-    df = _add_derived_columns(df)
+    df = _add_derived_columns(csv_df)
     df = df.sort_values('timestamp').reset_index(drop=True)
+
+    # Exclude pre-March-2 tests (too few to analyse) and Columbia University
+    # (single-day outlier — insufficient data for that context).
+    df = df[df['date'] >= pd.Timestamp('2026-03-02')]
+    df = df[df['network_context'] != 'Columbia University']
 
     if success_only:
         mask = (df['run_success'] == True) & df['download_mbps'].notna()

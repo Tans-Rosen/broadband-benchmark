@@ -44,7 +44,6 @@ rng = np.random.default_rng(42)
 CONTEXT_ORDER = [
     'Home – Miami (Comcast)',
     'Home – NYC (Spectrum)',
-    'Columbia University',
     'Verizon Fios',
 ]
 

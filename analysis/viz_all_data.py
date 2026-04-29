@@ -8,9 +8,8 @@ Three stacked panels: download speed · upload speed · latency.
 Background shading indicates the active network context (ISP / physical
 location) inferred from server and ISP metadata (see data_loader.py).
 
-Includes all 88 usable measurements:
-  • 85 rows from data/all_runs.csv  (Mar 13 – Apr 12, 2026)
-  •  3 standalone JSON files         (Feb 26, 2026)
+Includes measurements from Mar 13 – Apr 13, 2026.
+Feb 26 (sparse standalone tests) and Columbia University (single day) excluded.
 
 Output
 ------
@@ -45,7 +44,7 @@ def _add_context_bands(ax, ctx_ranges):
         ax.axvspan(
             start - pd.Timedelta(hours=12),
             end   + pd.Timedelta(hours=12),
-            alpha=0.40, color=color, zorder=0, linewidth=0,
+            alpha=0.28, color=color, zorder=0, linewidth=0,
         )
 
 
@@ -56,14 +55,15 @@ def make_figure() -> plt.Figure:
     fig, axes = plt.subplots(3, 1, figsize=(16, 13), sharex=True)
     fig.patch.set_facecolor('#FAFAFA')
 
+    n = len(df)
     fig.suptitle(
-        'Broadband Benchmark — All Collected Measurements (Feb 26 – Apr 12, 2026)',
+        'Broadband Benchmark — All Collected Measurements (Mar 13 – Apr 13, 2026)',
         fontsize=14, fontweight='bold', y=0.995,
     )
     fig.text(
         0.5, 0.975,
-        'Every successful run shown individually — no aggregation  |  '
-        'n = 88 measurements across 3 platforms',
+        f'Every successful run shown individually — no aggregation  |  '
+        f'n = {n} measurements across 3 platforms',
         ha='center', fontsize=10, color='#555555',
     )
 
@@ -119,15 +119,6 @@ def make_figure() -> plt.Figure:
         title='Network Context', title_fontsize=9,
         fontsize=8.5, loc='upper left', framealpha=0.92,
         edgecolor='#CCCCCC',
-    )
-
-    # --- Annotate the Feb 26 → Mar 13 data gap ---
-    axes[0].annotate(
-        '← 15-day gap\n   (no data collected)',
-        xy=(pd.Timestamp('2026-03-05'), axes[0].get_ylim()[1] * 0.05),
-        xytext=(pd.Timestamp('2026-03-05'), axes[0].get_ylim()[1] * 0.35),
-        fontsize=8.5, color='#888888', ha='center',
-        arrowprops=dict(arrowstyle='->', color='#AAAAAA', lw=1),
     )
 
     # --- X-axis formatting (shared, bottom panel drives labels) ---

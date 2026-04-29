@@ -70,15 +70,15 @@ def _title_page(pdf):
             transform=ax.transAxes)
 
     ax.text(0.5, 0.52,
-            'Data collected February 26 – April 12, 2026\n'
+            'Data collected March 13 – April 13, 2026\n'
             'Platforms: Ookla (speedtest-cli & speedtest binary), M-Lab NDT7, Netflix Fast.com\n'
-            'Location: Home (Miami / NYC), Columbia University, Verizon Fios',
+            'Location: Home (Miami / NYC), Verizon Fios',
             ha='center', va='center', fontsize=12, color='#444444',
             transform=ax.transAxes, linespacing=1.8)
 
     ax.text(0.5, 0.36,
             'Charts in this PDF\n'
-            '  01  All Collected Measurements (88 individual data points)\n'
+            '  01  All Collected Measurements (individual data points)\n'
             '  02  Platform Performance Over Time (daily medians)\n'
             '  03  Performance Distributions (box plots)\n'
             '  04  Summary Statistics and Run Reliability\n'

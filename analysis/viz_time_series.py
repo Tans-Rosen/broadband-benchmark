@@ -11,9 +11,8 @@ Why daily medians?
   The daily median collapses each day to a single representative value.
 
 Background shading shows the active network context (ISP / physical location)
-on each date.  Vertical dashed lines mark notable methodology changes:
-  • March 23  — Ookla switches from speedtest-cli to the official binary
-  • April 6   — Test run from Columbia University campus network
+on each date.  A vertical dashed line marks the March 23 Ookla tool switch
+(speedtest-cli → official binary).
 
 Output
 ------
@@ -46,7 +45,7 @@ def _add_context_bands(ax, ctx_ranges):
         ax.axvspan(
             start - pd.Timedelta(hours=12),
             end   + pd.Timedelta(hours=12),
-            alpha=0.35, color=CONTEXT_COLORS.get(ctx, '#F5F5F5'),
+            alpha=0.25, color=CONTEXT_COLORS.get(ctx, '#F5F5F5'),
             zorder=0, linewidth=0,
         )
 
@@ -133,7 +132,6 @@ def make_figure() -> plt.Figure:
 
     for ax in axes:
         _annotate_event(ax, '2026-03-23', 'Ookla: speedtest-cli → speedtest binary', color='#7D3C98')
-        _annotate_event(ax, '2026-04-06', 'Columbia campus network', color='#1E8449')
         _annotate_event(ax, '2026-04-08', 'Verizon Fios location', color='#884EA0')
 
     # --- Series legend (first panel) ---
